@@ -1,0 +1,6 @@
+name: FishrodFlying
+main: com.fishrodflying.grapple.FishrodGrapplePlugin
+version: 1.0.0
+api-version: '1.21'
+author: FishrodFlying
+description: High-performance sneak-triggered grappling hook for fishing rods.
